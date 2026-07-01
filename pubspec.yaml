@@ -6,9 +6,6 @@ repository: https://github.com/Mkohm/streaming_json_parser
 environment:
   sdk: ">=3.3.4 <4.0.0"
 
-dependencies:
-
 dev_dependencies:
   lints: ^3.0.0
   test: ^1.31.0
-
