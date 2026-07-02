@@ -1,3 +1,4 @@
+// ignore: unnecessary_library_name
 library streaming_json_parser;
 
 part 'lexer.dart';

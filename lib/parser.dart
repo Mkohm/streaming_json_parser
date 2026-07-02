@@ -1,3 +1,5 @@
+// ignore_for_file: prefer_typing_uninitialized_variables
+
 part of 'streaming_json_parser.dart';
 
 List<dynamic> parseArray(List<dynamic> tokens) {
@@ -56,7 +58,8 @@ Map<String, dynamic> parseObject(List<dynamic> tokens) {
 
       if (tokens[0] != JSON_COLON) {
         throw Exception(
-            'Expected colon after key in object, got: ${tokens[0]}');
+          'Expected colon after key in object, got: ${tokens[0]}',
+        );
       }
 
       var result = parseTokens(tokens.sublist(1));

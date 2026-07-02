@@ -1,3 +1,5 @@
+// ignore_for_file: constant_identifier_names
+
 part of 'streaming_json_parser.dart';
 
 const String JSON_COMMA = ',';
@@ -15,7 +17,7 @@ const List<String> JSON_SYNTAX = [
   JSON_LEFTBRACKET,
   JSON_RIGHTBRACKET,
   JSON_LEFTBRACE,
-  JSON_RIGHTBRACE
+  JSON_RIGHTBRACE,
 ];
 
 const int FALSE_LEN = 'false'.length;
@@ -35,7 +37,7 @@ Map<String, dynamic> lexString(String string) {
     if (c == JSON_QUOTE) {
       return {
         'value': jsonString,
-        'rest': string.substring(jsonString.length + 1)
+        'rest': string.substring(jsonString.length + 1),
       };
     } else {
       jsonString += c;
