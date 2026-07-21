@@ -1,4 +1,4 @@
-import 'package:flutter_test/flutter_test.dart';
+import 'package:test/test.dart';
 import 'package:streaming_json_parser/streaming_json_parser.dart';
 
 void main() {
