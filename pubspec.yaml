@@ -1,4 +1,5 @@
 name: streaming_json_parser
+resolution: workspace
 description: "A JSON parser that parses streaming or incomplete JSON"
 version: 0.0.4
 repository: https://github.com/Mkohm/streaming_json_parser
